@@ -1,0 +1,4 @@
+com\authentication\security\AuthenticationServiceTest.class
+com\authentication\security\PasswordStrengthCheckerTest.class
+com\authentication\security\EncryptionUtilityTest.class
+com\authentication\security\PasswordHasherTest.class
